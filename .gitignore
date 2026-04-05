@@ -1,0 +1,26 @@
+# Symfony
+/symfony-app/var/
+/symfony-app/vendor/
+/symfony-app/.env.local
+/symfony-app/.env.*.local
+
+# Docker
+docker/mysql/data/
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Composer
+composer.lock
+
+# Environment files
+.env
+.env.local
