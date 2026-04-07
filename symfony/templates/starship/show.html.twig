@@ -1,0 +1,25 @@
+{% extends 'base.html.twig' %}
+
+{% block title %} {{ starship.name }}{% endblock %}
+{% block body %}
+    <h1>Starship: {{ starship.name }}</h1>
+    <table>
+        <tr>
+            <td>Name</td>
+            <td>{{ starship.name }}</td>
+        </tr>
+        <tr>
+            <td>Class</td>
+            <td>{{ starship.class }}</td>
+        </tr>
+        <tr>
+            <td>Captain</td>
+            <td>{{ starship.captain }}</td>
+        </tr>
+        <tr>
+            <td>Status</td>
+            <td>{{ starship.status }}</td>
+        </tr>
+    </table>
+    <a href="{{ path('main') }}">Main</a>
+{% endblock %}

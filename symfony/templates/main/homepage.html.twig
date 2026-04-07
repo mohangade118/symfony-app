@@ -1,0 +1,18 @@
+{% extends 'base.html.twig' %}
+{% block body %}
+<h1>SpaceShip Station</h1>
+
+<p>StarShip Count: {{ count }}</p>
+
+<h2>My Favourite StarShip</h2>
+    {% for starship in starships %}
+        <p>
+            Name: {{ starship.name }} <br />
+            Captain: {{ starship.captain }} <br />
+            Class: {{ starship.class }} <br />
+            Status: {{ starship.status }} <br />
+            <a href="{{ path('app_starship_show',{id: starship.id}) }}">GoTo</a>
+        </p>
+        <br />
+    {% endfor %}
+{% endblock %}
